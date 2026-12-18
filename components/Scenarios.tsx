@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useReader } from "./ReaderState";
+import { confetti } from "./confetti";
 
 const scenarios = [
   { who: "Maya sets her own goal of one new album a week. She uses Last.fm to keep track but keeps her profile private.", answer: "game", why: "She set the goal and can step away. The record serves her purposes." },
@@ -27,7 +28,8 @@ export default function Scenarios() {
                   key={a}
                   className="btn"
                   aria-pressed={pick === a}
-                  onClick={() => {
+                  onClick={(e) => {
+                    if (a === s.answer && pick !== a) confetti(e.currentTarget);
                     setChoice(si, a);
                     setPicks((p) => ({ ...p, [si]: a }));
                   }}
@@ -40,7 +42,7 @@ export default function Scenarios() {
               <div className="verdict">
                 <b>
                   {pick === s.answer
-                    ? "Agreed. "
+                    ? "Yup! "
                     : "I’d call it " + (s.answer === "game" ? "a healthy game. " : "captured. ")}
                 </b>
                 {s.why}

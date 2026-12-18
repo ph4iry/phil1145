@@ -10,8 +10,6 @@ export type Meal = {
   profileType: string;
   /** Badge you'd wear on the friends leaderboard if this meal ranks first. */
   badge: string;
-  /** What the meal meant, for the argument card: "<memory> is now a 8.0." Set on one meal only. */
-  memory?: string;
 };
 
 /** What the page "keeps" about the reader; shown back to them in the profile. */
@@ -29,15 +27,12 @@ type Ctx = {
   setTop: (meal: Meal, score: number) => void;
   addApp: (name: string) => void;
   setChoice: (i: number, choice: string) => void;
-  scoreExample: string;
-  setScoreExample: (s: string) => void;
 };
 
 const ReaderContext = createContext<Ctx | null>(null);
 
 export function ReaderProvider({ children }: { children: ReactNode }) {
   const kept = useRef<Kept>({ top: null, topScore: 0, choices: {}, apps: new Set(), start: 0 });
-  const [scoreExample, setScoreExample] = useState("Your meals now have scores out of ten.");
   useEffect(() => {
     kept.current.start = Date.now();
   }, []);
@@ -55,7 +50,7 @@ export function ReaderProvider({ children }: { children: ReactNode }) {
     },
   }));
   return (
-    <ReaderContext.Provider value={{ ...api, scoreExample, setScoreExample }}>{children}</ReaderContext.Provider>
+    <ReaderContext.Provider value={api}>{children}</ReaderContext.Provider>
   );
 }
 

@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { Slot } from "./RefImage";
 import { Cite } from "./Cite";
-import { prefersReducedMotion, useReader } from "./ReaderState";
+import { prefersReducedMotion } from "./ReaderState";
 
 /* Gallery slot ids per step. Step 4 and 5 share the last gallery. */
 const galleries: { cls: string; slots: { id: string; tall?: boolean }[] }[] = [
@@ -20,13 +20,12 @@ const galleries: { cls: string; slots: { id: string; tall?: boolean }[] }[] = [
 ];
 
 export default function Argue() {
-  const { scoreExample } = useReader();
   const premises = [
-    { claim: "Many human activities aim at rich, plural, hard-to-measure values.", ex: "A dinner can matter because of who was there." },
-    { claim: "Games offer the pleasure of value clarity by replacing those values with simple, explicit goals.", ex: "You knew exactly what to do a moment ago: pick one." },
-    { claim: "When a platform attaches simple metrics to an activity, it gives that activity the structure of a game.", ex: scoreExample },
-    { claim: "Because clarity feels good, people start pursuing the metric instead of the original value.", ex: "Next time, would you pick the restaurant that raises your list, or the one you love?" },
-    { claim: "So platforms that gamify an activity tend to cause value capture: the metric displaces the value it was meant to track.", ex: "" },
+    { claim: "Many human activities aim at rich, plural, hard-to-measure values." },
+    { claim: "Games offer the pleasure of value clarity by replacing those values with simple, explicit goals." },
+    { claim: "When a platform attaches simple metrics to an activity, it gives that activity the structure of a game." },
+    { claim: "Because clarity feels good, people start pursuing the metric instead of the original value." },
+    { claim: "So platforms that gamify an activity tend to cause value capture: the metric displaces the value it was meant to track." },
   ];
   const steps = premises.length;
 
@@ -118,14 +117,11 @@ export default function Argue() {
               numbers that feel like a score. Nguyen and his coauthors call the result{" "}
               <span className="hit">
                 <em>value capture</em>: a simple, outside metric quietly replaces the value it was supposed to track.
-              </span>  Notice the ranking of the meals was a small example of this effect in action. Keep scrolling for the full argument!
+              </span>  Notice the ranking of the meals was a small example of this effect in action.
             </p>
             <div className={["argue-card", out && "out", final && "final"].filter(Boolean).join(" ")} aria-hidden="true">
               <span className="argue-num">{shown + 1}</span>
-              <div>
-                <p className="argue-claim">{p.claim}</p>
-                {p.ex && <p className="argue-ex">{p.ex}</p>}
-              </div>
+              <p className="argue-claim">{p.claim}</p>
             </div>
             <div className="argue-dots" aria-hidden="true">
               {premises.map((_, k) => (
@@ -149,7 +145,7 @@ export default function Argue() {
       </div>
       <ol className="sr-only">
         {premises.map((q) => (
-          <li key={q.claim}>{q.claim + (q.ex ? " " + q.ex : "")}</li>
+          <li key={q.claim}>{q.claim}</li>
         ))}
       </ol>
     </>

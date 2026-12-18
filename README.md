@@ -24,4 +24,8 @@ Ids name the slot's position, not what the picture shows, so you can swap pictur
 - `caption` (optional) is shown under the image. Since it describes the picture, it lives with `src` and changes with it.
 - Every slot's `<img>` gets `alt` set to its reference id. If `src` is empty or the file fails to load, the page shows that id in the slot instead of a picture.
 
-The full-essay link points to `/essay.pdf`; put the PDF at `public/essay.pdf`.
+The full-essay link opens `public/essay.pdf` (the companion summary essay). To update it, replace that file.
+
+## Compressing images
+
+`npm run images` converts every PNG/JPEG in `public/images` to WebP (longest side 1600px, quality 82), updates the matching `src` paths in `data/images.json`, and moves the originals to `image-originals/` (not served). Run it again after adding new images. `npm run images -- --dry` previews without changing anything; `MAX=2000 QUALITY=90 npm run images` changes the settings.

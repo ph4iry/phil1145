@@ -7,7 +7,7 @@ import { prefersReducedMotion, useReader, type Meal } from "./ReaderState";
 
 /* Each meal's photo is the image slot named by refId in data/images.json. */
 const meals: Meal[] = [
-  { name: "Panda Express, Wendy's, and Wings Over", detail: "Celebrating fast food friendsgiving with my friends!", refId: "meal-1", profileType: "Friendsgiving host", badge: "Most sentimental", memory: "A fast food friendsgiving" },
+  { name: "Panda Express, Wendy's, and Wings Over", detail: "Celebrating fast food friendsgiving with my friends!", refId: "meal-1", profileType: "Friendsgiving host", badge: "Most sentimental" },
   { name: "growl growl", detail: "My best friends and I went there right when it opened!", refId: "meal-2", profileType: "Opening-day regular", badge: "Most loyal" },
   { name: "Raising Canes", detail: "Did you know the Golden Raising Canes has all the walls plated gold for its golden birthday?", refId: "meal-3", profileType: "Landmark chaser", badge: "Most touristy" },
   { name: "Soul on Shawmut", detail: "My boyfriend and I wanted to try somewhere new before a party and we found this place a couple blocks from my apartment.", refId: "meal-4", profileType: "New-place hunter", badge: "Most adventurous" },
@@ -24,7 +24,7 @@ function leaderboard(top: Meal) {
 }
 
 export default function RankingHero() {
-  const { setTop, setScoreExample } = useReader();
+  const { setTop } = useReader();
   const [pair, setPair] = useState<[Meal, Meal] | null>(null);
   const [round, setRound] = useState(0);
   const [leaving, setLeaving] = useState(false);
@@ -60,15 +60,13 @@ export default function RankingHero() {
       if (cancelled) return;
       setSorted(out);
       setTop(out[0], scores[0]);
-      const g = out.findIndex((m) => m.memory);
-      if (g >= 0) setScoreExample(`${out[g].memory} is now a ${scores[g].toFixed(1)}.`);
       /* Show the stories first, then cross them out so the loss is visible as it happens */
       setTimeout(() => setFaded(true), prefersReducedMotion() ? 0 : 1400);
     })();
     return () => {
       cancelled = true;
     };
-  }, [setTop, setScoreExample]);
+  }, [setTop]);
 
   function pick(aWins: boolean) {
     if (leaving) return;

@@ -10,7 +10,6 @@ import Interview from "@/components/Interview";
 import Annotated from "@/components/Annotated";
 import Scenarios from "@/components/Scenarios";
 import Profile from "@/components/Profile";
-import InstagramEmbed from "@/components/InstagramEmbed";
 
 const diary: [string, string][] = [
   ["Mar 2", "★★★★"], ["Mar 5", "★★★"], ["Mar 9", "★★★★½"], ["Mar 14", "★★"],
@@ -73,16 +72,15 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <p style={{ marginTop: "2rem" }}>Switch the card between how it felt and what the app kept.</p>
         </div>
         <div className="wide">
           <div className="trio solo">
             <FeltCard
               feltRef="card-1-felt"
               trackedRef="card-1-tracked"
-              felt="Lucy Bedroque's “c” was the song I kept on loop while grinding through algorithms homework. I told a friend so, and they reacted. That was the whole exchange."
+              felt="Lucy Bedroque's “c” was the album I kept on loop while grinding through algorithms homework. I told my friends in the group chat, but why'd I need to?"
               score="173"
-              meta="Superfan recap preview. Lucy Bedroque plays this week, posted to the group chat, where a friend replied “wow.”"
+              meta="My friend got a notification previewing the weekly recap. I forgot my listening was even tracked! Lots of Lucy Bedroque plays that week, which surprised my circle a lot."
             />
           </div>
         </div>
@@ -94,35 +92,22 @@ export default function Home() {
       <section id="davis">
         <Deco icon="star" top="4rem" left="calc(50% - 30rem)" rotate={-8} size={50} />
         <div className="col">
-          <p className="say">It isn’t just willpower.</p>
+          <p className="say">But I mean, no one forces you. The app just nudges.</p>
           <p>
-            You could say no one forces anyone to chase a number.{" "}
+            So why chase the number at all?{" "}
             <Cite to="howArtifactsAfford">Jenny Davis’s account of affordances</Cite> answers that.
-            Artifacts don’t just allow actions; they can <em>demand</em>, <em>encourage</em>, <em>discourage</em>, or{" "}
-            <em>request</em> them, and each layer pulls in its own way.
+            An artifact can afford an action in six ways: it can <em>request</em> it, <em>demand</em> it,{" "}
+            <em>encourage</em> it, <em>discourage</em> it, <em>refuse</em> it, or simply <em>allow</em> it. Each
+            layer pulls in its own way.
           </p>
         </div>
         <Annotated />
       </section>
 
-      <section id="overboard">
-        <Deco icon="spark" top="6rem" left="calc(50% - 26rem)" size={40} rotate={15} />
-        <Deco icon="star" top="16rem" right="calc(50% - 25rem)" size={44} rotate={12} />
-        <div className="col">
-          <p className="say center">Some people take it further.</p>
-          <InstagramEmbed url="https://www.instagram.com/reel/ChlP4EOjN0S/" />
-          <p className="reel-link">
-            <a href="https://www.instagram.com/reel/ChlP4EOjN0S/" target="_blank" rel="noopener">
-              Open on Instagram
-            </a>
-          </p>
-        </div>
-      </section>
-
       <section id="interview">
         <Deco icon="ticket" top="4rem" right="calc(50% - 31rem)" rotate={-14} size={70} />
         <div className="col">
-          <p className="say center">Then I asked someone outside my music bubble.</p>
+          <p className="say center">So I asked a friend about their experience outside the music bubble.</p>
         </div>
         <Interview />
       </section>
@@ -132,7 +117,7 @@ export default function Home() {
         <Deco icon="ticket" top="5rem" left="calc(50% - 31rem)" rotate={12} size={66} />
         <Deco icon="spark" top="20rem" right="calc(50% - 30rem)" size={42} />
         <div className="col">
-          <p className="say">These apps also remember for you.</p>
+          <p className="say">These apps remember your memories for you.</p>
           <p>
             Letterboxd arranges every film you’ve seen by the day you watched it. Goodreads keeps every book, Last.fm
             every song, Beli every restaurant. In{" "}
@@ -220,16 +205,12 @@ export default function Home() {
             <Cite to="twitterGamifies">treat games as an art form</Cite> in their own right. So scoring can’t be the problem.
           </p>
           <p>
-            Agreed. The difference is the player’s relationship to the score. Two tests: <strong>who set the goal</strong>
+            I agree. The difference is the player’s relationship to the score. Two tests: <strong>who set the goal</strong>
             , and <strong>can you step outside the game?</strong> Try them on four people.
           </p>
           <Scenarios />
         </div>
       </section>
-
-      <div className="band">
-        <Slot refId="band-3" />
-      </div>
 
       <section id="archive">
         <div className="col">
@@ -257,7 +238,6 @@ export default function Home() {
           <h2 className="say" style={{ maxWidth: "40rem", marginLeft: "auto", marginRight: "auto" }}>
             Read the companion essay.
           </h2>
-          {/* Put the PDF at public/essay.pdf */}
           <a className="doc" href="/essay.pdf" target="_blank" rel="noopener" aria-label="Open the full essay as a PDF">
             <article className="essay doc-page" aria-hidden="true">
               <p className="mla-run">Sanon 1</p>

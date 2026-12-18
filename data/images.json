@@ -1,219 +1,219 @@
 {
   "meal-1": {
-    "src": "/images/friendsgiving.png",
+    "src": "/images/friendsgiving.webp",
     "note": "Hero ranking polaroid for meal #1"
   },
   "meal-2": {
-    "src": "/images/growlgrowl.jpeg",
+    "src": "/images/growlgrowl.webp",
     "note": "Hero ranking polaroid for meal #2"
   },
   "meal-3": {
-    "src": "/images/raisingcanes.png",
+    "src": "/images/raisingcanes.webp",
     "note": "Hero ranking polaroid for meal #3"
   },
   "meal-4": {
-    "src": "/images/soulonshawmut.png",
+    "src": "/images/soulonshawmut.webp",
     "note": "Hero ranking polaroid for meal #4"
   },
   "band-1": {
-    "src": "/images/band1.png",
+    "src": "/images/band1.webp",
     "note": "Wide band after the hero",
     "caption": "went on a trip with rhythm games club to the round1 in holyoke ma; we went to an asian fusion spot inside of the mall and had two tables of just our group!"
   },
   "argue-0-1": {
-    "src": "/images/ppt-night.jpeg",
-    "note": "Argument gallery, step 1 (2x2 grid)"
+    "src": "/images/ppt-night.webp",
+    "note": "Argument gallery, step 1 (2x2 grid)",
+    "caption": "presentation night"
   },
   "argue-0-2": {
-    "src": "/images/maimai.png",
-    "note": "Argument gallery, step 1 (2x2 grid)"
+    "src": "/images/maimai.webp",
+    "note": "Argument gallery, step 1 (2x2 grid)",
+    "caption": "playing arcade games"
   },
   "argue-0-3": {
-    "src": "/images/sonias-dinner.jpeg",
-    "note": "Argument gallery, step 1 (2x2 grid)"
+    "src": "/images/sonias-dinner.webp",
+    "note": "Argument gallery, step 1 (2x2 grid)",
+    "caption": "cooking dinner with friends"
   },
   "argue-0-4": {
-    "src": "/images/choir-concert.jpeg",
-    "note": "Argument gallery, step 1 (2x2 grid)"
+    "src": "/images/choir-concert.webp",
+    "note": "Argument gallery, step 1 (2x2 grid)",
+    "caption": "performing in choir"
   },
   "argue-1-1": {
-    "src": "/images/games/tetris.png",
+    "src": "/images/games/tetris.webp",
     "note": "Argument gallery, step 2 (3x2 grid)"
   },
   "argue-1-2": {
-    "src": "/images/games/mario-kart.jpg",
+    "src": "/images/games/mario-kart.webp",
     "note": "Argument gallery, step 2 (3x2 grid)"
   },
   "argue-1-3": {
-    "src": "/images/games/nyt-crossword.png",
+    "src": "/images/games/nyt-crossword.webp",
     "note": "Argument gallery, step 2 (3x2 grid)",
     "fit": "contain"
   },
   "argue-1-4": {
-    "src": "/images/games/catan.jpg",
+    "src": "/images/games/catan.webp",
     "note": "Argument gallery, step 2 (3x2 grid)"
   },
   "argue-1-5": {
-    "src": "/images/games/chess.jpg",
+    "src": "/images/games/chess.webp",
     "note": "Argument gallery, step 2 (3x2 grid)"
   },
   "argue-1-6": {
-    "src": "/images/games/minecraft.png",
+    "src": "/images/games/minecraft.webp",
     "note": "Argument gallery, step 2 (3x2 grid)"
   },
   "argue-2-1": {
-    "src": "/images/superfan-results.png",
+    "src": "/images/superfan-results.webp",
     "note": "Argument gallery, step 3 (tall phone screenshot)"
   },
   "argue-3-1": {
-    "src": "/images/losttheranking.png",
+    "src": "/images/losttheranking.webp",
     "note": "Argument gallery, step 4 (single screenshot)"
   },
   "band-2-left": {
-    "src": "/images/band2l.jpeg",
+    "src": "/images/band2l.webp",
     "note": "Paired band, left",
-    "caption": "me at the concert"
+    "caption": "me at the concert for yeule, a cool alternative artist that my friend and i like"
   },
   "band-2-right": {
-    "src": "/images/band2r.jpeg",
+    "src": "/images/band2r.webp",
     "note": "Paired band, right",
     "caption": "my friend and i logging it on superfan"
   },
   "card-1-felt": {
-    "src": "/images/card1felt.png",
+    "src": "/images/card1felt.webp",
     "note": "Felt/tracked card 1, 'How it felt' photo"
   },
   "card-1-tracked": {
-    "src": "/images/card1tracked.png",
+    "src": "/images/card1tracked.webp",
     "note": "Felt/tracked card 1, 'What the app kept' screenshot"
   },
   "app-icon-01": {
-    "src": "/images/icons/letterboxd.png",
+    "src": "/images/icons/letterboxd.webp",
     "note": "App carousel icon #1"
   },
   "app-icon-02": {
-    "src": "/images/icons/strava.png",
+    "src": "/images/icons/strava.webp",
     "note": "App carousel icon #2"
   },
   "app-icon-03": {
-    "src": "/images/icons/beli.png",
+    "src": "/images/icons/beli.webp",
     "note": "App carousel icon #3"
   },
   "app-icon-04": {
-    "src": "/images/icons/airbuds.png",
+    "src": "/images/icons/airbuds.webp",
     "note": "App carousel icon #4"
   },
   "app-icon-05": {
-    "src": "/images/icons/goodreads.png",
+    "src": "/images/icons/goodreads.webp",
     "note": "App carousel icon #5"
   },
   "app-icon-06": {
-    "src": "/images/icons/myanimelist.png",
+    "src": "/images/icons/myanimelist.webp",
     "note": "App carousel icon #6"
   },
   "app-icon-07": {
-    "src": "/images/icons/rateyourmusic.png",
+    "src": "/images/icons/rateyourmusic.webp",
     "note": "App carousel icon #7"
   },
   "app-icon-08": {
-    "src": "/images/icons/albumoftheyear.png",
+    "src": "/images/icons/albumoftheyear.webp",
     "note": "App carousel icon #8"
   },
   "app-icon-09": {
-    "src": "/images/icons/lastfm.png",
+    "src": "/images/icons/lastfm.webp",
     "note": "App carousel icon #9"
   },
   "app-icon-10": {
-    "src": "/images/icons/untappd.png",
+    "src": "/images/icons/untappd.webp",
     "note": "App carousel icon #10"
   },
   "app-icon-11": {
-    "src": "/images/icons/alltrails.png",
+    "src": "/images/icons/alltrails.webp",
     "note": "App carousel icon #11"
   },
   "app-icon-12": {
-    "src": "/images/icons/steam.png",
+    "src": "/images/icons/steam.webp",
     "note": "App carousel icon #12"
   },
   "app-icon-13": {
-    "src": "/images/icons/fragrantica.png",
+    "src": "/images/icons/fragrantica.webp",
     "note": "App carousel icon #13"
   },
   "interview-avatar": {
-    "src": "/images/eric.png",
+    "src": "/images/eric.webp",
     "note": "Contact avatar on the interview phone"
   },
   "annot-1": {
-    "src": "",
+    "src": "/images/annot1.webp",
     "note": "Annotated phone screen segment #1 (matches pin 1)"
   },
   "annot-2": {
-    "src": "",
+    "src": "/images/annot2.webp",
     "note": "Annotated phone screen segment #2 (matches pin 2)"
   },
   "annot-3": {
-    "src": "",
+    "src": "/images/annot3.webp",
     "note": "Annotated phone screen segment #3 (matches pin 3)"
   },
   "annot-4": {
-    "src": "",
+    "src": "/images/annot4.webp",
     "note": "Annotated phone screen segment #4 (matches pin 4)"
   },
   "diary-01": {
-    "src": "/images/posters/equestria-girls.jpg",
+    "src": "/images/posters/equestria-girls.webp",
     "note": "Diary grid poster #1"
   },
   "diary-02": {
-    "src": "/images/posters/avengers-doomsday.jpg",
+    "src": "/images/posters/avengers-doomsday.webp",
     "note": "Diary grid poster #2"
   },
   "diary-03": {
-    "src": "/images/posters/the-odyssey.jpg",
+    "src": "/images/posters/the-odyssey.webp",
     "note": "Diary grid poster #3"
   },
   "diary-04": {
-    "src": "/images/posters/300.jpg",
+    "src": "/images/posters/300.webp",
     "note": "Diary grid poster #4"
   },
   "diary-05": {
-    "src": "/images/posters/obsession.jpg",
+    "src": "/images/posters/obsession.webp",
     "note": "Diary grid poster #5"
   },
   "diary-06": {
-    "src": "/images/posters/the-fall.jpg",
+    "src": "/images/posters/the-fall.webp",
     "note": "Diary grid poster #6"
   },
   "diary-07": {
-    "src": "/images/posters/minecraft-movie.jpg",
+    "src": "/images/posters/minecraft-movie.webp",
     "note": "Diary grid poster #7"
   },
   "diary-08": {
-    "src": "/images/posters/angry-birds-3.jpg",
+    "src": "/images/posters/angry-birds-3.webp",
     "note": "Diary grid poster #8"
   },
   "diary-09": {
-    "src": "/images/posters/skyfall.jpg",
+    "src": "/images/posters/skyfall.webp",
     "note": "Diary grid poster #9"
   },
   "diary-10": {
-    "src": "/images/posters/no-way-home.jpg",
+    "src": "/images/posters/no-way-home.webp",
     "note": "Diary grid poster #10"
   },
   "diary-11": {
-    "src": "/images/posters/sunrise-on-the-reaping.jpg",
+    "src": "/images/posters/sunrise-on-the-reaping.webp",
     "note": "Diary grid poster #11"
   },
   "diary-12": {
-    "src": "/images/posters/maze-runner.png",
+    "src": "/images/posters/maze-runner.webp",
     "note": "Diary grid poster #12"
   },
   "backlash-1": {
-    "src": "/images/backlash.png",
+    "src": "/images/backlash.webp",
     "note": "Tilted image in the backlash section"
-  },
-  "band-3": {
-    "src": "",
-    "note": "Wide band before the archive section"
   },
   "profile-avatar": {
     "src": "/images/avatar-placeholder.svg",
