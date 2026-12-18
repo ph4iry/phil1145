@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Keeping score
 
-## Getting Started
-
-First, run the development server:
+Next.js version of the "Keeping score" scrolling essay.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Images
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Every image on the page sits in a slot with a generic reference id (`meal-1`, `band-1`, `argue-1-3`, `diary-07`, ...).
+Ids name the slot's position, not what the picture shows, so you can swap pictures without renaming anything.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`data/images.json` maps each id to a file in `public/`:
 
-## Learn More
+```json
+"band-1": { "src": "/images/band-1.jpg", "note": "Wide band after the hero" }
+```
 
-To learn more about Next.js, take a look at the following resources:
+- `src` is the path under `public/` (so `/images/band-1.jpg` is `public/images/band-1.jpg`). Leave it `""` for an empty slot.
+- `note` only says where the slot is on the page; the site doesn't use it.
+- `fit` (optional): `"contain"` shows the whole image on a white tile instead of cropping it to fill the slot. Use it for logos.
+- `caption` (optional) is shown under the image. Since it describes the picture, it lives with `src` and changes with it.
+- Every slot's `<img>` gets `alt` set to its reference id. If `src` is empty or the file fails to load, the page shows that id in the slot instead of a picture.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The full-essay link points to `/essay.pdf`; put the PDF at `public/essay.pdf`.
