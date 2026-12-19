@@ -26,7 +26,7 @@ const messages: { me: boolean; pair: number; text: string }[] = [
 /* One paragraph per scroll step; its messages are the ones whose pair matches its index. */
 const beats: ReactNode[] = [
   <>
-    <p>Eric is the most devoted Beli user I know, so I expected the interview to prove my point. It didn’t.</p>
+    <p>My friend Eric is the most devoted Beli user I know, so I expected the interview to prove my point. It didn’t.</p>
     <p>He’s never picked a restaurant for the sake of his list.</p>
   </>,
   <>
@@ -39,16 +39,15 @@ const beats: ReactNode[] = [
       he barely plays.
     </p>
     <p>
-      That’s close to what <Cite to="twitterGamifies">Twitter gamifying the conversation</Cite> calls a{" "}
+      That’s close to what <Cite to="twitterGamifies">Nguyen et al in Twitter Gamifies the Conversation</Cite> calls a{" "}
       <span className="hit">value-independent user: someone who treats the scores as tools, not goals.</span>
     </p>
   </>,
   <>
     <p>
-      The first layer is another story. Beli is how Eric keeps track of places he’s tried, and if he forgot to log a
-      meal, he’d go back and rank it later.
+      The first layer is another story though. Beli is how Eric keeps track of places he’s tried, and if he forgot to log a meal, he’d still go back and rank it later.
     </p>
-    <p>A mindful user can opt out of the meta-game. The record still does its work.</p>
+    <p>A mindful user can opt out of the competitive aspect, but the record still does its work.</p>
   </>,
 ];
 

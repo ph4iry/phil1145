@@ -117,7 +117,9 @@ export default function Argue() {
               numbers that feel like a score. Nguyen and his coauthors call the result{" "}
               <span className="hit">
                 <em>value capture</em>: a simple, outside metric quietly replaces the value it was supposed to track.
-              </span>  Notice the ranking of the meals was a small example of this effect in action.
+              </span> Notice the ranking of the meals was a small example of this effect in action.
+              <br /><br />
+              Here are the basics of the argument:
             </p>
             <div className={["argue-card", out && "out", final && "final"].filter(Boolean).join(" ")} aria-hidden="true">
               <span className="argue-num">{shown + 1}</span>

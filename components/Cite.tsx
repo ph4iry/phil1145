@@ -9,6 +9,7 @@ export const sources = {
   internetOfUs: "https://wwnorton.co.uk/books/9780871406613-the-internet-of-us",
   readingChallenges: "https://arxiv.org/abs/2612.03133",
   superfan: "https://www.superfan.social/about",
+  nicheApps: "https://www.bostonglobe.com/2025/11/01/business/strava-letterboxd-niche-social-media/",
   lastfm: "https://www.last.fm",
 } as const;
 

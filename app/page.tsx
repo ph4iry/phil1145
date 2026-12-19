@@ -56,18 +56,17 @@ export default function Home() {
         <div className="col">
           <p className="say">Hobby apps play two games at once.</p>
           <p>
-            <Cite to="superfan">Superfan</Cite> and <Cite to="lastfm">Last.fm</Cite> are hobby apps: small rooms built around one pastime, each combining a personal log, a
-            score, and a friend feed. That combination means they gamify twice.
+            <Cite to="superfan">Superfan</Cite> and <Cite to="lastfm">Last.fm</Cite> are what I&apos;m going to call hobby apps: small rooms built around one pastime, each combining a personal log, some insight related to a score or rating, and a friend feed. I argue that these apps create a dual-layered, or for short, a &ldquo;meta&rdquo; gamification.
           </p>
           <div className="layers">
             <div className="layer">
               <span className="tag">Layer 1: score the hobby</span>
-              <p>Plays, minutes, ratings. Like a Fitbit counting steps, the app turns listening into a number.</p>
+              <p>Plays, minutes, ratings. Like a Fitbit counting steps, the app turns listening into a number. It&apos;s easy to understand and track.</p>
             </div>
             <div className="layer">
               <span className="tag">Layer 2: score the scores</span>
               <p>
-                Weekly rankings, crowns, “least mainstream.” Like Twitter counting likes, the app turns your numbers into
+                Weekly rankings, crowns, “least mainstream,” even things like Spotify Wrapped. For example, on Twitter (or I suppose “X the Everything App”), the metric of like counts on the app turns your numbers into
                 a contest with friends.
               </p>
             </div>
@@ -96,6 +95,7 @@ export default function Home() {
           <p>
             So why chase the number at all?{" "}
             <Cite to="howArtifactsAfford">Jenny Davis’s account of affordances</Cite> answers that.
+            <br /><br />
             An artifact can afford an action in six ways: it can <em>request</em> it, <em>demand</em> it,{" "}
             <em>encourage</em> it, <em>discourage</em> it, <em>refuse</em> it, or simply <em>allow</em> it. Each
             layer pulls in its own way.
@@ -107,7 +107,7 @@ export default function Home() {
       <section id="interview">
         <Deco icon="ticket" top="4rem" right="calc(50% - 31rem)" rotate={-14} size={70} />
         <div className="col">
-          <p className="say center">So I asked a friend about their experience outside the music bubble.</p>
+          <p className="say center">So, I asked a friend about their experience outside the music bubble.</p>
         </div>
         <Interview />
       </section>
@@ -143,8 +143,7 @@ export default function Home() {
             })}
           </div>
           <p>
-            The record keeps the date and the stars. Whatever made the film matter, it doesn’t keep, and since you no
-            longer need to remember, you might not either.
+            The record keeps the date and the stars. Whatever made the film matter, is optional to keep, and the detailed experience that made it meaningful remains with the user.
           </p>
         </div>
       </section>
@@ -153,11 +152,10 @@ export default function Home() {
         <Deco icon="vinyl" top="3rem" right="calc(50% - 31rem)" size={72} rotate={-6} />
         <div className="wide">
           <div className="col" style={{ padding: 0 }}>
-            <p className="say">Some people want out entirely.</p>
+            <p className="say">But amid the hype, people want out entirely.</p>
             <p>
-              Not everyone plays along. One anonymous music fan put up a protest page against rating sites like Rate
-              Your Music and Album of the Year, and against the scoreboard culture that grew around them. The page says
-              it has nothing to do with the sites themselves; it is one person’s rant, and an angry one.
+              One anonymous music fan put up a protest page against rating sites like Rate
+              Your Music and Album of the Year, and against the scoreboard culture that grew around them.
             </p>
           </div>
           <div className="backlash">
@@ -181,7 +179,7 @@ export default function Home() {
               </p>
               <p>
                 That last detail is the archive problem exactly: people change what they do so the record looks right.
-                The author’s fix is the same one this project lands on, taken all the way. Stop using the sites, and
+                I agree with the author’s fix: stop using the sites, and
                 share music with friends who care what you like.
               </p>
               <a
@@ -201,36 +199,102 @@ export default function Home() {
         <div className="col">
           <p className="say">But games are good.</p>
           <p>
-            The strongest objection: these apps get people running, exploring, and connecting. Nguyen and his coauthors{" "}
-            <Cite to="twitterGamifies">treat games as an art form</Cite> in their own right. So scoring can’t be the problem.
+            The strongest objection is that gamification helps. Superfan gives my friends and me a weekly reason to
+            share music, and Eric says Beli has helped him find new restaurants. Nguyen and his coauthors{" "}
+            <Cite to="twitterGamifies">treat games as an art form</Cite> in their own right, and they concede that
+            gamification can be fine when an activity has a naturally simple target, like learning a language. Users
+            even <Cite to="nicheApps">describe these small apps as more positive than Instagram or Facebook</Cite>. So
+            maybe scoring isn’t the problem.
           </p>
           <p>
-            I agree. The difference is the player’s relationship to the score. Two tests: <strong>who set the goal</strong>
-            , and <strong>can you step outside the game?</strong> Try them on four people.
+            My reply is that listening isn’t language learning. A language has a simple target: you learn the words or
+            you don’t. Listening doesn’t.{" "}
+            <span className="hit">
+              Its value lies in the mood, the memory, and the people, none of which minutes played can record.
+            </span>{" "}
+            So the question isn’t whether scores are bad, but whether a given score is still a game you’re playing or a
+            game that’s playing you.
           </p>
+          <p>
+            The reading gives two tests for telling them apart. The first is <strong>authorship</strong>: who set the
+            goal? The authors object that Twitter’s metrics come prefabricated and can’t be adjusted to our purposes.
+            The second is <strong>exit</strong>: can you step outside the game? A game ends, but a hobby app’s history
+            never does, and no crown is ever settled.
+          </p>
+          <p>Try both tests on four listeners:</p>
           <Scenarios />
+          <p>
+            The authors also describe a way to escape capture even inside the game: the <em>value-independent</em>{" "}
+            user, who treats scores as data rather than goals. Eric shows that such users exist, at least on the second
+            layer. He has never picked a restaurant because of how it would affect his list. The next section asks
+            whether authorship and value-independence are enough.
+          </p>
         </div>
       </section>
 
       <section id="archive">
+        <Deco icon="star" top="5rem" left="calc(50% - 31rem)" rotate={-10} size={52} />
         <div className="col">
-          <p className="say">Is choosing your own goal enough?</p>
+          <p className="say">So is choosing your own goal enough?</p>
           <p>
-            On the first layer, you can at least set the goal. On Goodreads you pick your own yearly reading target. Yet{" "}
+            Nguyen, Magnani, and Kennedy’s answer to value capture rests on <strong>authorship</strong>. Their worry is
+            about metrics someone else designed: Twitter’s likes come prefabricated, and you can’t adjust them to your
+            own purposes. So a goal you set for yourself should protect you.{" "}
+            <span className="hit">Hobby apps break that answer on both layers, and their archives break it a third way.</span>
+          </p>
+          <p>
+            Start with the second layer, where authorship is impossible by design. Whether I wear an artist’s crown
+            depends on how much my friends play them. Whether I’m “least mainstream” depends on what everyone else
+            streamed that week. No one can author a score computed from other people’s behavior, so on this layer the
+            remedy has nothing to hold on to.
+          </p>
+          <p>
+            On the first layer, authorship is possible but still falls short. On Goodreads you pick your own yearly
+            reading target. Yet{" "}
             <Cite to="readingChallenges">a 2026 study of 37.8 million books finished by more than 610,000 readers</Cite>{" "}
-            found that the books people finished in December got shorter
-            once the challenge existed, and shorter still as December 31 approached.{" "}
-            <span className="hit">The goal was theirs. The count still decided what they read.</span>
+            found that the books people finished in December got shorter once the challenge existed, and shorter still
+            as December 31 approached. The goal was theirs. The count still decided what they read.
           </p>
           <p>
-            On the second layer, you can’t write the game at all. Whether you wear an artist’s crown depends on how much
-            your friends play them. Whether you’re “least mainstream” depends on what everyone else streamed that week.
-            No one can author a score computed from other people.
+            The authors could reply that readers only chose the number, while Goodreads chose what counts as one: a
+            150-page book and a 900-page book are both “one book.” That’s fair, and the study can’t settle it. But{" "}
+            <Cite to="technopoly">Postman’s Thamus</Cite> points to the deeper problem. His worry was never about who
+            would do the writing, but that people would write at all, because a technology’s uses follow from its form.
+            A counter invites counting, whoever sets the target.
           </p>
+          <p>
+            The archive makes even value-independence harder to keep. Eric is value-independent on the second layer,
+            but the first layer takes effect anyway. A Twitter user can still judge for themselves whether a tweet did
+            its job, but a log of your own experiences slowly becomes your main way back to them, and a record we
+            consult like memory is a record we trust like memory. Eric already treats Beli as the record of where he
+            has eaten, and he would go back to rank a meal he forgot, just so the record stays complete.
+          </p>
+          <p>
+            So the remedy has a gap. Authorship helps on the first layer but can’t reach the second, and
+            value-independence wears down once the score has become the archive.{" "}
+            <strong>What matters most is exit:</strong> being able to step outside the game on both layers.
+            It&apos;s perfectly fine to turn off rankings and public defaults, letting some favorite artists go uncrowned, and keep some
+            songs and meals out of the record on purpose.
+          </p>
+          <p>So here we are! I end your journey on this site with a choice for you to make: the exit.</p>
         </div>
       </section>
 
       <Profile />
+
+      <section id="ending">
+        <Deco icon="ticket" top="3.5rem" right="calc(50% - 30rem)" rotate={12} size={64} />
+        <Deco icon="note" top="12rem" left="calc(50% - 29rem)" rotate={-10} size={44} />
+        <div className="col">
+          <p className="say">Before you go:</p>
+          <p>
+            When I think back to the concerts my friends and I have logged together, I remember the people, the songs,
+            and the nights themselves. I could not tell you where I placed in any week’s ranking. I could maybe sift for
+            a screenshot of proof of “most niche” for the week, but I remember much more vividly the tinnitus I had to
+            deal with for the days after.
+          </p>
+        </div>
+      </section>
 
       <section id="essay">
         <Deco icon="note" top="4rem" right="calc(50% - 30rem)" rotate={-12} size={52} />
