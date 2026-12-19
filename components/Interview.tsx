@@ -39,7 +39,7 @@ const beats: ReactNode[] = [
       he barely plays.
     </p>
     <p>
-      That’s close to what <Cite to="twitterGamifies">Nguyen et al in Twitter Gamifies the Conversation</Cite> calls a{" "}
+      That’s close to what <Cite to="twitterGamifies">Nguyen et al. in “Twitter Gamifies the Conversation”</Cite> call a{" "}
       <span className="hit">value-independent user: someone who treats the scores as tools, not goals.</span>
     </p>
   </>,

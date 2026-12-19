@@ -11,7 +11,7 @@ const bricolage = Bricolage_Grotesque({
 });
 
 export const metadata: Metadata = {
-  title: "Live, Laugh, Post: the meta-gamification of hobby apps",
+  title: "Live, Laugh, Post: The Meta-Gamification of Hobby Apps",
   description:
     "An interactive scrolling essay on how hobby apps like Superfan, Last.fm, Letterboxd and Beli score a pastime, then rank the scores against your friends.",
 };

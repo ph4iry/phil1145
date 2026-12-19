@@ -5,7 +5,7 @@ import { Slot } from "./RefImage";
 
 const notes = [
   { pin: 0, side: "left", verb: "Demands", layer: 1, text: "To be in the weekly ranking at all, your listening has to be connected and counted." },
-  { pin: 1, side: "right", verb: "Requests", layer: 2, text: "The weekly ranking arrives unasked. If you join the app with friends you don’t enter it with the intention of being part of a contest, but you’re told where you placed anyway because metrics and comparison are the backbone of the app." },
+  { pin: 1, side: "right", verb: "Requests", layer: 2, text: "The weekly ranking arrives unasked, and it requests that you check where you placed and compare yourself to your friends. You didn’t join for a contest, but you’re told your place anyway, because comparison is the backbone of the app." },
   { pin: 2, side: "left", verb: "Discourages", layer: 1, text: "Scrobbling is on by default. Keeping a song off the record means turning it off, so not being counted becomes the deliberate act." },
   { pin: 3, side: "right", verb: "Encourages", layer: 2, text: "For anyone already competitive, crowns reward playing an artist more than your friends, and any crown can be taken away with the next play." },
 ] as const;

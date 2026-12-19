@@ -56,17 +56,17 @@ export default function Home() {
         <div className="col">
           <p className="say">Hobby apps play two games at once.</p>
           <p>
-            <Cite to="superfan">Superfan</Cite> and <Cite to="lastfm">Last.fm</Cite> are what I&apos;m going to call hobby apps: small rooms built around one pastime, each combining a personal log, some insight related to a score or rating, and a friend feed. I argue that these apps create a dual-layered, or for short, a &ldquo;meta&rdquo; gamification.
+            <Cite to="superfan">Superfan</Cite> and <Cite to="lastfm">Last.fm</Cite> are what I’m going to call hobby apps: small rooms built around one pastime, each combining a personal log, some insight related to a score or rating, and a friend feed. I argue that these apps create a dual-layered, or for short, a “meta” gamification.
           </p>
           <div className="layers">
             <div className="layer">
               <span className="tag">Layer 1: score the hobby</span>
-              <p>Plays, minutes, ratings. Like a Fitbit counting steps, the app turns listening into a number. It&apos;s easy to understand and track.</p>
+              <p>Plays, minutes, ratings. Like a Fitbit counting steps, the app turns listening into a number. It’s easy to understand and track.</p>
             </div>
             <div className="layer">
               <span className="tag">Layer 2: score the scores</span>
               <p>
-                Weekly rankings, crowns, “least mainstream,” even things like Spotify Wrapped. For example, on Twitter (or I suppose “X the Everything App”), the metric of like counts on the app turns your numbers into
+                Weekly rankings, crowns, “least mainstream,” even things like Spotify Wrapped. It works like likes on Twitter: the second layer turns your numbers into
                 a contest with friends.
               </p>
             </div>
@@ -77,7 +77,7 @@ export default function Home() {
             <FeltCard
               feltRef="card-1-felt"
               trackedRef="card-1-tracked"
-              felt="Lucy Bedroque's “c” was the album I kept on loop while grinding through algorithms homework. I told my friends in the group chat, but why'd I need to?"
+              felt="Lucy Bedroque’s “c” was the album I kept on loop while grinding through algorithms homework. I told my friends in the group chat, but why’d I need to?"
               score="173"
               meta="My friend got a notification previewing the weekly recap. I forgot my listening was even tracked! Lots of Lucy Bedroque plays that week, which surprised my circle a lot."
             />
@@ -143,7 +143,7 @@ export default function Home() {
             })}
           </div>
           <p>
-            The record keeps the date and the stars. Whatever made the film matter, is optional to keep, and the detailed experience that made it meaningful remains with the user.
+            The record keeps the date and the stars. Whatever made the film matter is optional to keep, and the detailed experience that made it meaningful remains with the user.
           </p>
         </div>
       </section>
@@ -152,7 +152,7 @@ export default function Home() {
         <Deco icon="vinyl" top="3rem" right="calc(50% - 31rem)" size={72} rotate={-6} />
         <div className="wide">
           <div className="col" style={{ padding: 0 }}>
-            <p className="say">But amid the hype, people want out entirely.</p>
+            <p className="say">But amid the hype, some users want out entirely.</p>
             <p>
               One anonymous music fan put up a protest page against rating sites like Rate
               Your Music and Album of the Year, and against the scoreboard culture that grew around them.
@@ -197,7 +197,7 @@ export default function Home() {
       <section id="games">
         <Deco icon="trophy" top="4rem" right="calc(50% - 30rem)" rotate={10} size={68} />
         <div className="col">
-          <p className="say">But games are good. And fun!</p>
+          <p className="say">&ldquo;I raise you a challenge: games are good. And fun!&rdquo;</p>
           <p>
             The strongest objection is that gamification helps. Superfan gives my friends and me a weekly reason to
             share music, and Eric says Beli has helped him find new restaurants. Nguyen and his coauthors{" "}
@@ -216,7 +216,7 @@ export default function Home() {
             game that’s playing you.
           </p>
           <p>
-            The reading gives two tests for telling them apart. The first is <strong>authorship</strong>: who set the
+            Nguyen et al gives two tests for telling them apart. The first is <strong>authorship</strong>: who set the
             goal? The authors object that Twitter’s metrics come prefabricated and can’t be adjusted to our purposes.
             The second is <strong>exit</strong>: can you step outside the game? A game ends, but a hobby app’s history
             never does, and no crown is ever settled.
@@ -267,14 +267,19 @@ export default function Home() {
             but the first layer takes effect anyway. A Twitter user can still judge for themselves whether a tweet did
             its job, but a log of your own experiences slowly becomes your main way back to them, and a record we
             consult like memory is a record we trust like memory. Eric already treats Beli as the record of where he
-            has eaten, and he would go back to rank a meal he forgot, just so the record stays complete.
+            has eaten, and he would go back to rank a meal he forgot, just so the record stays complete. On its own,
+            that might just be good record-keeping. Alongside the Goodreads data, though, it suggests the count shapes
+            the habit even when the contest doesn’t.
           </p>
           <p>
             So the remedy has a gap. Authorship helps on the first layer but can’t reach the second, and
-            value-independence wears down once the score has become the archive.{" "}
+            value-independence wears down once the score has become the archive. The gap isn’t that the authors missed
+            exit. It’s that authorship fails on both layers, so exit, which they treat as a feature of games rather
+            than a remedy, has to carry the whole weight.{" "}
             <strong>What matters most is exit:</strong> being able to step outside the game on both layers.
-            It&apos;s perfectly fine to turn off rankings and public defaults, letting some favorite artists go uncrowned, and keep some
-            songs and meals out of the record on purpose.
+            It’s perfectly fine to turn off rankings and public defaults, letting some favorite artists go uncrowned, and keep some
+            songs and meals out of the record on purpose. And because the archive does memory’s work, exit also means
+            keeping some of the record yourself: remembering a night without checking what the app logged.
           </p>
           <p>So here we are! I end your journey on this site with a choice for you to make: the exit.</p>
         </div>
@@ -314,7 +319,7 @@ export default function Home() {
                 <br />
                 18 December 2026
               </p>
-              <h1>Live, Laugh, Post: Meta-gamification by means of hobby apps</h1>
+              <h1>Live, Laugh, Post: The Meta-Gamification of Hobby Apps</h1>
               <h2>Introduction</h2>
               <p>
                 Every week, my friends and I share what we have been listening to on Superfan, an app where we also

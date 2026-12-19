@@ -117,7 +117,7 @@ export default function Argue() {
               numbers that feel like a score. Nguyen and his coauthors call the result{" "}
               <span className="hit">
                 <em>value capture</em>: a simple, outside metric quietly replaces the value it was supposed to track.
-              </span> Notice the ranking of the meals was a small example of this effect in action.
+              </span> Ranking those meals was a small taste of the first step: a meaningful experience became a number. Value capture is what happens when the number starts to matter more than the meal.
               <br /><br />
               Here are the basics of the argument:
             </p>

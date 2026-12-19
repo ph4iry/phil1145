@@ -32,7 +32,7 @@ export default function AppCarousel() {
 
   return (
     <div className="apps" aria-label="Tracker apps">
-      <p style={{ marginBottom: ".5rem" }}>In doing research for this project, I wanted to find as many apps as possible that fit my criteria of &ldquo;hobby apps&rdquo;. Here are a few examples!</p>
+      <p style={{ marginBottom: ".5rem" }}>In doing research for this project, I wanted to find as many apps as possible that fit my criteria of “hobby apps”. Here are a few examples!</p>
       <div className="marquee">
         <ul className="track">
           {/* Two identical runs make the marquee loop seamlessly; the copy is hidden from assistive tech. */}
