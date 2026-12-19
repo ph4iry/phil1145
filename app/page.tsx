@@ -197,7 +197,7 @@ export default function Home() {
       <section id="games">
         <Deco icon="trophy" top="4rem" right="calc(50% - 30rem)" rotate={10} size={68} />
         <div className="col">
-          <p className="say">But games are good.</p>
+          <p className="say">But games are good. And fun!</p>
           <p>
             The strongest objection is that gamification helps. Superfan gives my friends and me a weekly reason to
             share music, and Eric says Beli has helped him find new restaurants. Nguyen and his coauthors{" "}
