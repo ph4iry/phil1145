@@ -149,7 +149,7 @@ export default function Home() {
         <Deco icon="vinyl" top="3rem" right="calc(50% - 31rem)" size={72} rotate={-6} />
         <div className="wide">
           <div className="col" style={{ padding: 0 }}>
-            <p className="say">But amid the hype, some users want out entirely.</p>
+            <p className="say">Amid all the hype, some users want out entirely.</p>
             <p>
               One anonymous music fan put up a protest page against rating sites like Rate
               Your Music and Album of the Year, and against the scoreboard culture that grew around them.
@@ -194,7 +194,7 @@ export default function Home() {
       <section id="games">
         <Deco icon="trophy" top="4rem" right="calc(50% - 30rem)" rotate={10} size={68} />
         <div className="col">
-          <p className="say">&ldquo;I raise you a challenge: games are good. And fun!&rdquo;</p>
+          <p className="say">&ldquo;Oh but objection! Games are good. And fun!&rdquo;</p>
           <p>
             The strongest objection is that gamification helps. Superfan gives my friends and me a weekly reason to
             share music, and Eric says Beli has helped him find new restaurants. Nguyen and his coauthors{" "}
