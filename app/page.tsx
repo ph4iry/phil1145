@@ -25,23 +25,20 @@ export default function Home() {
       {/* Opening: the ranking trap */}
       <RankingHero />
 
-      <div className="band">
-        <Slot refId="band-1" />
-      </div>
-
       <section id="name">
         <div className="wide">
           <Argue />
         </div>
         <div className="col">
           <p>
-            Nguyen expands this idea in his 2026 book{" "}
+            For more information about it, Nguyen expands this idea in his 2026 book{" "}
             <Cite to="theScore">
               <em>The Score</em>
             </Cite>
             , which follows scoring systems from Twitter
             into step counts, streaks, and everyday life.
           </p>
+          <p>Let&rsquo;s explore the implications of this dual-layered approach and how it shapes our relationship with technology and each other. I&rsquo;ll use music as a primary framework for my analysis, as an avid Superfan/Airbuds/Last.fm/Stats.fm (yeah, the list goes on) user.</p>
         </div>
       </section>
 
@@ -352,6 +349,53 @@ export default function Home() {
             </article>
             <span className="btn doc-open">Read the full essay (PDF)</span>
           </a>
+          <h3 id="works-cited-heading" className="works-cited-title">Works Cited</h3>
+          <div className="works-cited" role="region" aria-labelledby="works-cited-heading">
+            <p>
+              Chen, Zihan, and Kaige Gao. “When the Count Becomes the Goal: How Reading Challenges Shift Readers
+              Toward Shorter Books.” <em>arXiv</em>, Dec. 2026,{" "}
+              <a className="cite" href="https://arxiv.org/abs/2612.03133">arxiv.org/abs/2612.03133</a>.
+            </p>
+            <p>
+              Davis, Jenny L. <em>How Artifacts Afford: The Power and Politics of Everyday Things</em>. MIT Press, 2020.
+            </p>
+            <p>
+              Lynch, Michael Patrick. “Google-Knowing.” <em>The Internet of Us: Knowing More and Understanding Less in
+              the Age of Big Data</em>, Liveright, 2016, pp. 21–40.
+            </p>
+            <p>
+              Nguyen, C. Thi, Meica Magnani, and Susan Kennedy. “Twitter Gamifies the Conversation.” <em>MIT Case
+              Studies in Social and Ethical Responsibilities of Computing</em>, Winter 2023,{" "}
+              <a className="cite" href="https://doi.org/10.21428/2c646de5.d901bfd9">https://doi.org/10.21428/2c646de5.d901bfd9</a>.
+            </p>
+            <p>
+              Postman, Neil. “The Judgment of Thamus.” <em>Technopoly: The Surrender of Culture to Technology</em>,
+              Vintage Books, 1993.
+            </p>
+            <p>
+              Ryan, Aidan. “Why Strava, Letterboxd, Beli, and Other Niche Social Media Apps Are Having a Moment.”{" "}
+              <em>The Boston Globe</em>, 1 Nov. 2025,{" "}
+              <a className="cite" href="https://www.bostonglobe.com/2025/11/01/business/strava-letterboxd-niche-social-media/">
+                www.bostonglobe.com/2025/11/01/business/strava-letterboxd-niche-social-media/
+              </a>
+              .
+            </p>
+            <p>
+              “Untitled Protest Page.” <em>rateyourmusic.org</em>, archived 4 Nov. 2026, Internet Archive Wayback
+              Machine,{" "}
+              <a className="cite" href="https://web.archive.org/web/20261104172521/https://rateyourmusic.org/">
+                web.archive.org/web/20261104172521/https://rateyourmusic.org/
+              </a>
+              .
+            </p>
+            <p>
+              Zuboff, Shoshana. “You Are Now Remotely Controlled.” <em>The New York Times</em>, 24 Jan. 2020,{" "}
+              <a className="cite" href="https://www.nytimes.com/2020/01/24/opinion/sunday/surveillance-capitalism.html">
+                www.nytimes.com/2020/01/24/opinion/sunday/surveillance-capitalism.html
+              </a>
+              .
+            </p>
+          </div>
         </div>
       </section>
 

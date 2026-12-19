@@ -9,16 +9,16 @@ npm run dev
 
 ## Images
 
-Every image on the page sits in a slot with a generic reference id (`meal-1`, `band-1`, `argue-1-3`, `diary-07`, ...).
+Every image on the page sits in a slot with a generic reference id (`meal-1`, `band-2-left`, `argue-1-3`, `diary-07`, ...).
 Ids name the slot's position, not what the picture shows, so you can swap pictures without renaming anything.
 
 `data/images.json` maps each id to a file in `public/`:
 
 ```json
-"band-1": { "src": "/images/band-1.jpg", "note": "Wide band after the hero" }
+"band-2-left": { "src": "/images/band2l.webp", "note": "Left photo of the concert pair" }
 ```
 
-- `src` is the path under `public/` (so `/images/band-1.jpg` is `public/images/band-1.jpg`). Leave it `""` for an empty slot.
+- `src` is the path under `public/` (so `/images/band2l.webp` is `public/images/band2l.webp`). Leave it `""` for an empty slot.
 - `note` only says where the slot is on the page; the site doesn't use it.
 - `fit` (optional): `"contain"` shows the whole image on a white tile instead of cropping it to fill the slot. Use it for logos.
 - `caption` (optional) is shown under the image. Since it describes the picture, it lives with `src` and changes with it.
